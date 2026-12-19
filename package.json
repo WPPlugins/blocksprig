@@ -1,0 +1,43 @@
+{
+	"name": "blocksprig",
+	"version": "1.0.0",
+	"description": "Custom Gutenberg blocks: Testimonial Slider, Pricing Table, FAQ Accordion with schema, CTA Banner, Team Grid and dynamic Latest Posts.",
+	"author": "Kishan Dhruv",
+	"license": "GPL-2.0-or-later",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/Kishandhruv/blocksprig.git"
+	},
+	"keywords": [
+		"wordpress",
+		"gutenberg",
+		"blocks",
+		"wordpress-plugin"
+	],
+	"main": "build/index.js",
+	"files": [
+		"build",
+		"src",
+		"package.json",
+		"includes",
+		"blocksprig.php",
+		"readme.txt",
+		"LICENSE"
+	],
+	"scripts": {
+		"build": "wp-scripts build --webpack-copy-php",
+		"start": "wp-scripts start --webpack-copy-php",
+		"lint:js": "wp-scripts lint-js src",
+		"lint:css": "wp-scripts lint-style \"src/**/*.scss\"",
+		"lint": "npm run lint:js && npm run lint:css",
+		"format": "wp-scripts format src",
+		"plugin-zip": "wp-scripts plugin-zip",
+		"packages-update": "wp-scripts packages-update"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^30.0.0"
+	},
+	"overrides": {
+		"typescript": "~5.6.0"
+	}
+}

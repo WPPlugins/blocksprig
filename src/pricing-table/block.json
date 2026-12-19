@@ -1,0 +1,98 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "blocksprig/pricing-table",
+  "version": "1.0.0",
+  "title": "Pricing Table",
+  "category": "blocksprig",
+  "icon": "money-alt",
+  "description": "Responsive pricing plans with a highlighted featured plan.",
+  "keywords": [
+    "pricing",
+    "plans",
+    "price",
+    "table"
+  ],
+  "textdomain": "blocksprig",
+  "attributes": {
+    "plans": {
+      "type": "array",
+      "default": [
+        {
+          "title": "Starter",
+          "currency": "$",
+          "price": "19",
+          "period": "/month",
+          "description": "For individuals getting started.",
+          "features": [
+            "1 website",
+            "Email support",
+            "Basic analytics"
+          ],
+          "buttonText": "Get started",
+          "buttonUrl": "#",
+          "featured": false,
+          "badge": ""
+        },
+        {
+          "title": "Business",
+          "currency": "$",
+          "price": "49",
+          "period": "/month",
+          "description": "For growing teams and stores.",
+          "features": [
+            "5 websites",
+            "Priority support",
+            "Advanced analytics",
+            "WooCommerce ready"
+          ],
+          "buttonText": "Choose Business",
+          "buttonUrl": "#",
+          "featured": true,
+          "badge": "Most popular"
+        },
+        {
+          "title": "Agency",
+          "currency": "$",
+          "price": "99",
+          "period": "/month",
+          "description": "For agencies managing clients.",
+          "features": [
+            "Unlimited websites",
+            "Dedicated manager",
+            "White-label reports"
+          ],
+          "buttonText": "Contact sales",
+          "buttonUrl": "#",
+          "featured": false,
+          "badge": ""
+        }
+      ]
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#4f46e5"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": true
+    },
+    "typography": {
+      "fontSize": true
+    },
+    "spacing": {
+      "padding": true,
+      "margin": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

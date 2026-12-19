@@ -1,0 +1,54 @@
+.wp-block-blocksprig-faq-accordion {
+
+	.blocksprig-faq__item {
+		border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+	}
+
+	.blocksprig-faq__question {
+		position: relative;
+		margin: 0;
+		padding: 1.1rem 2.5rem 1.1rem 0;
+		font-size: 1.1em;
+		font-weight: 600;
+		cursor: pointer;
+		list-style: none;
+
+		&::-webkit-details-marker {
+			display: none;
+		}
+
+		&::after {
+			content: "+";
+			position: absolute;
+			top: 50%;
+			right: 0.5rem;
+			transform: translateY(-50%);
+			font-size: 1.5em;
+			font-weight: 400;
+			line-height: 1;
+			transition: transform 0.2s ease;
+		}
+
+		&:focus-visible {
+			outline: 2px solid currentcolor;
+			outline-offset: 2px;
+		}
+	}
+
+	details[open] > .blocksprig-faq__question::after {
+		transform: translateY(-50%) rotate(45deg);
+	}
+
+	.blocksprig-faq__answer {
+		padding: 0 0 1.25rem;
+		line-height: 1.7;
+		opacity: 0.85;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.wp-block-blocksprig-faq-accordion .blocksprig-faq__question::after {
+		transition: none;
+	}
+}

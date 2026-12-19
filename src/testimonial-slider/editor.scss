@@ -1,0 +1,6 @@
+@use "../shared/editor";
+
+.wp-block-blocksprig-testimonial-slider.is-editor .blocksprig-testimonials__slide {
+	padding-bottom: 1.5rem;
+	border-bottom: 1px dashed rgba(0, 0, 0, 0.15);
+}

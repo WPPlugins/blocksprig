@@ -1,0 +1,26 @@
+// Editor-only helpers shared by all blocks.
+.blocksprig-item-controls {
+	display: flex;
+	justify-content: flex-end;
+	gap: 2px;
+	margin-bottom: 8px;
+	opacity: 0.35;
+	transition: opacity 0.15s ease;
+}
+
+*:hover > .blocksprig-item-controls,
+*:focus-within > .blocksprig-item-controls {
+	opacity: 1;
+}
+
+.blocksprig-add-item {
+	margin-top: 16px;
+}
+
+.blocksprig-editor-fields {
+	margin-top: 12px;
+	padding: 8px;
+	border: 1px dashed #ccc;
+	border-radius: 4px;
+	font-size: 13px;
+}

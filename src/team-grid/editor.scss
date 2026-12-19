@@ -1,0 +1,27 @@
+@use "../shared/editor";
+
+.wp-block-blocksprig-team-grid {
+
+	.blocksprig-team__photo-button {
+		display: block;
+		margin: 0 auto;
+		padding: 0;
+		border: 0;
+		background: none;
+		cursor: pointer;
+	}
+
+	.blocksprig-team__photo--placeholder {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border: 2px dashed #ccc;
+		background: #f6f7f7;
+		color: #757575;
+		font-size: 13px;
+	}
+
+	.blocksprig-editor-fields {
+		text-align: left;
+	}
+}

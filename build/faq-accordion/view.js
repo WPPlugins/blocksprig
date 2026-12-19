@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll('.blocksprig-faq[data-allow-multiple="false"]').forEach(e=>{const o=Array.from(e.querySelectorAll(".blocksprig-faq__item"));o.forEach(e=>{e.addEventListener("toggle",()=>{e.open&&o.forEach(o=>{o!==e&&o.open&&(o.open=!1)})})})})});

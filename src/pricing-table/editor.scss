@@ -1,0 +1,14 @@
+@use "../shared/editor";
+
+.wp-block-blocksprig-pricing-table {
+
+	.blocksprig-pricing__features li {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+	}
+
+	.blocksprig-pricing__plan .blocksprig-editor-fields {
+		text-align: left;
+	}
+}

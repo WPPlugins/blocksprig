@@ -1,0 +1,74 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "blocksprig/testimonial-slider",
+  "version": "1.0.0",
+  "title": "Testimonial Slider",
+  "category": "blocksprig",
+  "icon": "format-quote",
+  "description": "Accessible testimonial carousel with autoplay, arrows and dots.",
+  "keywords": [
+    "testimonial",
+    "review",
+    "slider",
+    "carousel"
+  ],
+  "textdomain": "blocksprig",
+  "attributes": {
+    "testimonials": {
+      "type": "array",
+      "default": [
+        {
+          "quote": "Working with this team doubled our online sales in three months.",
+          "name": "Jane Cooper",
+          "role": "CEO, Acme Inc."
+        },
+        {
+          "quote": "Fast, professional and always one step ahead. Highly recommended.",
+          "name": "Robert Fox",
+          "role": "Marketing Lead, Globex"
+        }
+      ]
+    },
+    "autoplay": {
+      "type": "boolean",
+      "default": true
+    },
+    "interval": {
+      "type": "number",
+      "default": 5000
+    },
+    "showArrows": {
+      "type": "boolean",
+      "default": true
+    },
+    "showDots": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": true,
+      "gradients": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    },
+    "spacing": {
+      "padding": true,
+      "margin": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js"
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "blocksprig/team-grid",
+  "version": "1.0.0",
+  "title": "Team Grid",
+  "category": "blocksprig",
+  "icon": "groups",
+  "description": "Grid of team members with photo, role, short bio and social links.",
+  "keywords": [
+    "team",
+    "members",
+    "staff",
+    "people"
+  ],
+  "textdomain": "blocksprig",
+  "attributes": {
+    "members": {
+      "type": "array",
+      "default": [
+        {
+          "name": "Alex Morgan",
+          "role": "Founder & Developer",
+          "bio": "",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": "",
+          "linkedin": "",
+          "twitter": ""
+        },
+        {
+          "name": "Priya Shah",
+          "role": "UI/UX Designer",
+          "bio": "",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": "",
+          "linkedin": "",
+          "twitter": ""
+        },
+        {
+          "name": "Sam Lee",
+          "role": "Project Manager",
+          "bio": "",
+          "imageId": 0,
+          "imageUrl": "",
+          "imageAlt": "",
+          "linkedin": "",
+          "twitter": ""
+        }
+      ]
+    },
+    "columns": {
+      "type": "number",
+      "default": 3
+    },
+    "imageShape": {
+      "type": "string",
+      "enum": [
+        "circle",
+        "rounded",
+        "square"
+      ],
+      "default": "circle"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": true
+    },
+    "typography": {
+      "fontSize": true
+    },
+    "spacing": {
+      "padding": true,
+      "margin": true,
+      "blockGap": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

@@ -1,0 +1,17 @@
+@use "../shared/editor";
+
+// In the editor every answer is visible so it can be edited.
+.wp-block-blocksprig-faq-accordion.is-editor {
+
+	.blocksprig-faq__item {
+		padding: 0.5rem 0;
+	}
+
+	.blocksprig-faq__question {
+		cursor: text;
+
+		&::after {
+			content: none;
+		}
+	}
+}

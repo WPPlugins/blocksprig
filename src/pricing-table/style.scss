@@ -1,0 +1,129 @@
+.wp-block-blocksprig-pricing-table {
+	--blocksprig-accent: #4f46e5;
+
+	.blocksprig-pricing__grid {
+		display: grid;
+		grid-template-columns: repeat(var(--blocksprig-columns, 3), minmax(0, 1fr));
+		gap: 1.5rem;
+		align-items: stretch;
+
+		@media (max-width: 781px) {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	.blocksprig-pricing__plan {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		padding: 2rem 1.5rem;
+		border: 1px solid rgba(0, 0, 0, 0.1);
+		border-radius: 12px;
+		background: #fff;
+		color: #1e1e1e;
+		text-align: center;
+
+		&.is-featured {
+			border: 2px solid var(--blocksprig-accent);
+			box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+
+			@media (min-width: 782px) {
+				transform: translateY(-8px);
+			}
+		}
+	}
+
+	.blocksprig-pricing__badge {
+		position: absolute;
+		top: 0;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		padding: 0.25rem 0.75rem;
+		border-radius: 999px;
+		background: var(--blocksprig-accent);
+		color: #fff;
+		font-size: 0.75rem;
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+		white-space: nowrap;
+	}
+
+	.blocksprig-pricing__title {
+		margin: 0 0 0.5rem;
+		font-size: 1.25em;
+	}
+
+	.blocksprig-pricing__price {
+		display: flex;
+		align-items: baseline;
+		justify-content: center;
+		gap: 2px;
+		margin-bottom: 0.5rem;
+	}
+
+	.blocksprig-pricing__currency {
+		font-size: 1.25em;
+		font-weight: 600;
+	}
+
+	.blocksprig-pricing__amount {
+		font-size: 3em;
+		font-weight: 800;
+		line-height: 1;
+	}
+
+	.blocksprig-pricing__period {
+		opacity: 0.6;
+	}
+
+	.blocksprig-pricing__description {
+		margin: 0 0 1.25rem;
+		opacity: 0.75;
+	}
+
+	.blocksprig-pricing__features {
+		flex: 1;
+		margin: 0 0 1.5rem;
+		padding: 0;
+		list-style: none;
+		text-align: left;
+
+		li {
+			position: relative;
+			padding: 0.5rem 0 0.5rem 1.75rem;
+			border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+
+			&::before {
+				content: "\2713";
+				position: absolute;
+				left: 0;
+				color: var(--blocksprig-accent);
+				font-weight: 700;
+			}
+		}
+	}
+
+	.blocksprig-pricing__button {
+		display: inline-block;
+		padding: 0.75rem 1.5rem;
+		border: 2px solid var(--blocksprig-accent);
+		border-radius: 8px;
+		background: transparent;
+		color: var(--blocksprig-accent);
+		font-weight: 600;
+		text-decoration: none;
+		transition: background 0.2s ease, color 0.2s ease;
+
+		&:hover,
+		&:focus-visible {
+			background: var(--blocksprig-accent);
+			color: #fff;
+		}
+	}
+
+	.is-featured .blocksprig-pricing__button {
+		background: var(--blocksprig-accent);
+		color: #fff;
+	}
+}

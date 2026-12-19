@@ -1,0 +1,62 @@
+.wp-block-blocksprig-team-grid {
+
+	.blocksprig-team__grid {
+		display: grid;
+		grid-template-columns: repeat(var(--blocksprig-columns, 3), minmax(0, 1fr));
+		gap: var(--wp--style--block-gap, 2rem);
+
+		@media (max-width: 781px) {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+
+		@media (max-width: 480px) {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	.blocksprig-team__member {
+		text-align: center;
+	}
+
+	.blocksprig-team__photo {
+		display: block;
+		width: 160px;
+		height: 160px;
+		margin: 0 auto 1rem;
+		object-fit: cover;
+	}
+
+	&.blocksprig-team--circle .blocksprig-team__photo {
+		border-radius: 50%;
+	}
+
+	&.blocksprig-team--rounded .blocksprig-team__photo {
+		border-radius: 16px;
+	}
+
+	.blocksprig-team__name {
+		margin: 0 0 0.25rem;
+		font-size: 1.15em;
+	}
+
+	.blocksprig-team__role {
+		margin: 0 0 0.75rem;
+		font-size: 0.9em;
+		opacity: 0.7;
+	}
+
+	.blocksprig-team__bio {
+		margin: 0 0 0.75rem;
+		font-size: 0.95em;
+	}
+
+	.blocksprig-team__social {
+		display: flex;
+		justify-content: center;
+		gap: 1rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		font-size: 0.875em;
+	}
+}

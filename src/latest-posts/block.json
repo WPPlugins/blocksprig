@@ -1,0 +1,43 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "blocksprig/latest-posts",
+	"version": "1.0.0",
+	"title": "Latest Posts Grid",
+	"category": "blocksprig",
+	"icon": "grid-view",
+	"description": "Dynamic, server-rendered grid of posts with category, order and display filters.",
+	"keywords": [ "posts", "blog", "latest", "grid", "query" ],
+	"textdomain": "blocksprig",
+	"attributes": {
+		"postsToShow": { "type": "number", "default": 6 },
+		"category": { "type": "number", "default": 0 },
+		"orderBy": {
+			"type": "string",
+			"enum": [ "date", "title", "comment_count", "rand" ],
+			"default": "date"
+		},
+		"order": {
+			"type": "string",
+			"enum": [ "asc", "desc" ],
+			"default": "desc"
+		},
+		"columns": { "type": "number", "default": 3 },
+		"showImage": { "type": "boolean", "default": true },
+		"showExcerpt": { "type": "boolean", "default": true },
+		"excerptLength": { "type": "number", "default": 20 },
+		"showDate": { "type": "boolean", "default": true },
+		"showAuthor": { "type": "boolean", "default": false },
+		"excludeCurrent": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": { "background": true, "text": true, "link": true },
+		"typography": { "fontSize": true },
+		"spacing": { "padding": true, "margin": true }
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php"
+}

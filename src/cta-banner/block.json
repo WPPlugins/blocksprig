@@ -1,0 +1,89 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "blocksprig/cta-banner",
+  "version": "1.0.0",
+  "title": "CTA Banner",
+  "category": "blocksprig",
+  "icon": "megaphone",
+  "description": "Call-to-action banner with optional background image, overlay and two layouts.",
+  "keywords": [
+    "cta",
+    "call to action",
+    "banner",
+    "button"
+  ],
+  "textdomain": "blocksprig",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": "Ready to grow your business?"
+    },
+    "text": {
+      "type": "string",
+      "default": "Let's build a fast, beautiful website that converts visitors into customers."
+    },
+    "buttonText": {
+      "type": "string",
+      "default": "Get a free quote"
+    },
+    "buttonUrl": {
+      "type": "string",
+      "default": "#"
+    },
+    "opensInNewTab": {
+      "type": "boolean",
+      "default": false
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "centered",
+        "split"
+      ],
+      "default": "centered"
+    },
+    "imageId": {
+      "type": "number"
+    },
+    "imageUrl": {
+      "type": "string"
+    },
+    "overlayOpacity": {
+      "type": "number",
+      "default": 50
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "color": {
+      "background": true,
+      "text": true,
+      "gradients": true,
+      "link": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    },
+    "spacing": {
+      "padding": true,
+      "margin": true
+    },
+    "__experimentalBorder": {
+      "radius": true
+    }
+  },
+  "example": {
+    "attributes": {
+      "layout": "centered"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}
